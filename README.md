@@ -1,26 +1,20 @@
+# Hi, I’m Anwarul Islam 👋
 
+**Product engineer building AI creative tools, browser editors, and developer tools.**
 
-# Anwarul Islam
+I’m a self-taught software engineer based in Bangladesh. I like building tools that make complicated work feel simple, whether that’s connecting AI generation steps on a canvas, editing video in a browser, or testing an API.
 
-> Product Engineer at [Hoppscotch](https://www.hoppscotch.io)
+[Portfolio](https://anwar.bd/) · [Résumé](https://anwar.bd/#resume) · [LinkedIn](https://www.linkedin.com/in/anwaarulislaam/) · [Codementor](https://www.codementor.io/@anwarulislam)
 
-> Say Hi! on WhatsApp [WhatsApp Link](https://bit.ly/anwar-whatsapp)
+## Selected work
 
-[![Twitter Follow](https://img.shields.io/badge/dynamic/json.svg?color=14171A&labelColor=37474f&logo=twitter&logoColor=4fc3f7&label=&query=%24[0].followers_count&url=https%3A%2F%2Fcdn.syndication.twimg.com%2Fwidgets%2Ffollowbutton%2Finfo.json%3Fscreen_names%3Danwaarulislaam&suffix=%20Followers)](https://twitter.com/anwaarulislaam)
-[![LinkedIn Connect](https://img.shields.io/badge/%20-Connect-black?color=14171A&labelColor=212121&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/anwaarulislaam/)
-[![Insta Follow](https://img.shields.io/badge/%20-Follow-black?color=14171A&labelColor=d81b60&logo=instagram&logoColor=ffffff)](https://www.instagram.com/anwaarulislaam/)
-[![Facebook Follow](https://img.shields.io/badge/%20-Connect-black?color=14171A&labelColor=1976d2&logo=facebook&logoColor=ffffff)](https://www.facebook.com/100049797995446/)
+- **[ImagineArt Workflows](https://www.imagine.art/workflow)** — Built React and TypeScript features for a node-based AI image and video editor, including AI resize and relight, in-canvas video trimming, and a keyboard-first command palette.
+- **[Hoppscotch](https://hoppscotch.com/)** · **81k GitHub stars** — Built API mocking features, refactored real-time API tooling, and unified workspace sync across the web and desktop apps.
+- **[OpenCut](https://opencut.app/)** · **99.3k GitHub stars** — Built timeline interactions for the open-source video editor, including track-label scroll sync, resizing, snapping, and ripple editing. Ranked **#3** on the [project’s contributor roster](https://opencut.app/contributors).
+- **[Ruler for Raycast](https://www.raycast.com/anwarulislam/ruler)** · **46k+ installs** — Created the original macOS extension, with a Swift/AppKit overlay and magnifier for measuring distances in pixels.
+- **[Flameshot](https://flameshot.org/)** · **31.7k GitHub stars** — Contributed a settings UI improvement to the cross-platform screenshot tool.
+- **[10 Minute School](https://10minuteschool.com/)** — Helped modernize the learning platform and built tools for live classes, interactive lessons, and course certificates.
 
-:wave: Hi there, My name is Anwar. I'm 28 years old, self-taught programmer. currently living in Dhaka, 🇧🇩. I love to work with new technologies and developing web applications.
+I mostly work with **TypeScript, React, Next.js, Vue, Angular, and Node.js**. I also build macOS tools with **Swift** and mentor developers through Codementor.
 
-## {...} My Stack
-
-```json
-{
-   "languages":["JavaScript", "TypeScript", "PHP", "Python"],
-   "backend":["NodeJS", "Laravel", "ExpressJS"],
-   "frontend":["Angular", "VueJS", "ReactJS"]
-}
-```
-
-[![Contact me on Codementor](https://www.codementor.io/m-badges/anwarulislam/im-a-cm-g.svg)](https://www.codementor.io/@anwarulislam?refer=badge)
+**Open to remote engineering roles and select contract projects.** Say hi on [LinkedIn](https://www.linkedin.com/in/anwaarulislaam/) or [WhatsApp](https://bit.ly/anwar-whatsapp).
