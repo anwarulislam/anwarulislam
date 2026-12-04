@@ -12,7 +12,7 @@ I’m a self-taught software engineer based in Bangladesh. I like building tools
 - **[Hoppscotch](https://hoppscotch.com/)** · **81k GitHub stars** — Built API mocking features, refactored real-time API tooling, and unified workspace sync across the web and desktop apps.
 - **[OpenCut](https://opencut.app/)** · **99.3k GitHub stars** — Built timeline interactions for the open-source video editor, including track-label scroll sync, resizing, snapping, and ripple editing. Ranked **#3** on the [project’s contributor roster](https://opencut.app/contributors).
 - **[Nearo](https://anwar.bd/nearo/)** — Built a Swift and SwiftUI app that pairs a Mac with an Android phone over Wi-Fi. Reply to texts from your Mac or browse your phone’s files in Finder.
-- **[ytm-rs](https://github.com/grapedjuice/ytm-rs)** — Contributed [shared room codes](https://github.com/grapedjuice/ytm-rs/pull/660) so friends using Morphe Music on Android can join listening sessions hosted in the Rust desktop player.
+- **[ytm-rs](https://github.com/grapedjuice/ytm-rs)** — Contributed to a native YouTube Music desktop player built in Rust for Windows, macOS, and Linux.
 - **[Ruler for Raycast](https://www.raycast.com/anwarulislam/ruler)** · **46k+ installs** — Created the original macOS extension, with a Swift/AppKit overlay and magnifier for measuring distances in pixels.
 - **[Flameshot](https://flameshot.org/)** · **31.7k GitHub stars** — Contributed a settings UI improvement to the cross-platform screenshot tool.
 - **[10 Minute School](https://10minuteschool.com/)** — Helped modernize the learning platform and built tools for live classes, interactive lessons, and course certificates.
